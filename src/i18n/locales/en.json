@@ -1,0 +1,105 @@
+{
+  "guide": {
+    "title": "API Usage Guide",
+    "quickStart": {
+      "title": "Quick Start",
+      "step1": {
+        "title": "1. Register Account",
+        "desc": "Click the \"Try ChatBot\" button, then select \"Sign up\" to register",
+        "note": "Note: Email verification is required for email registration"
+      },
+      "step2": {
+        "title": "2. Get API Key",
+        "list": {
+          "1": "Click on your avatar in the top right corner after logging in",
+          "2": "Select \"Settings\" option",
+          "3": "Find and copy the Model API Key in the settings page"
+        },
+        "step1": "Click on your avatar in the top right corner after logging in",
+        "step2": "Select \"Settings\" option",
+        "step3": "Find and copy the Model API Key in the settings page"
+      },
+      "step3": {
+        "title": "3. Check Balance",
+        "desc": "Check remaining tokens in the top right corner of chat interface"
+      }
+    },
+    "basicInfo": {
+      "title": "Basic Information",
+      "apiKey": "Get Model API Key from Settings page",
+      "model": "Please copy the model ID below",
+      "baseUrl": "${VITE_OPENAI_BASE_URL}",
+      "apiKeyDesc": "Get Model API Key from Settings page",
+      "modelDesc": "Please copy the model ID below",
+      "baseUrlLabel": "Base URL",
+      "apiKeyLabel": "API Key",
+      "modelLabel": "Model"
+    },
+    "models": {
+      "title": "Available Models",
+      "name": "Model Name",
+      "id": "Model ID",
+      "rate": "Rate"
+    },
+
+    "integration": {
+      "title": "Integration Guide",
+      "notice": "Please use OpenAI format for integration",
+      "documentation": "Detailed Documentation",
+      "tutorial": "View Tutorial",
+      "description": "Choose OpenAI format for integration, supporting multiple methods:",
+      "tavern": {
+        "title": "SillyTavern",
+        "desc1": "Select Custom (OpenAI Compatible) as source",
+        "desc2": "Fill in Base URL, API Key and model name to use"
+      },
+      "clineAgent": {
+        "title": "Cline Agent",
+        "desc1": "Select OpenAI Compatible as Provider",
+        "desc2": "Fill in Base URL, API Key and model name to use"
+      },
+      "n8n": {
+        "title": "N8N Workflow Integration",
+        "step1": "Add HTTP Request node",
+        "step2": "Configure API authentication",
+        "step3": "Set request parameters"
+      },
+      "chatbox": {
+        "title": "Chatbox Desktop Client",
+        "feature1": "Support multiple model switching",
+        "feature2": "Provide history management",
+        "feature3": "Clean user interface"
+      },
+      "cherryStudio": {
+        "title": "Cherry Studio",
+        "step1": "Add model, input model ID",
+        "step2": "Change Base URL to: ${VITE_OPENAI_BASE_URL}",
+        "step3": "Fill in API Key"
+      },
+      "dify": {
+        "title": "Dify Integration",
+        "step1": "In provider settings, select 'OpenAI API'",
+        "step2": "Set Base URL to: ${VITE_OPENAI_BASE_URL}",
+        "step3": "Use a Gemini model name"
+      }
+    },
+    "pricing": {
+      "title": "Pricing Rules",
+      "description": "Our new pricing model is based on separate input and output token calculations:",
+      "inputRate": "Input token rate: 1x (baseline)",
+      "outputRate": "Output token rate: Model-specific multiplier",
+      "formula": "Total cost = Input tokens + (Output tokens × Model rate)",
+      "example": "Example: For a model with 4x rate",
+      "exampleCalc": "• Input: 100 tokens × 1 = 100 cost units",
+      "exampleCalc2": "• Output: 50 tokens × 4 = 200 cost units",
+      "exampleTotal": "• Total cost: 100 + 200 = 300 cost units",
+      "note": "This ensures fair pricing based on actual resource usage for both input processing and output generation."
+    },
+    "important": {
+      "title": "Important Notes",
+      "tip1": "Please keep your API Key secure and do not share it with others",
+      "tip2": "New users will receive initial free credits",
+      "tip3": "You can purchase more tokens from the Settings page"
+    }
+  }
+}

@@ -1,0 +1,314 @@
+.guide-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: #fff;
+}
+
+.guide-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.guide-section {
+  margin-bottom: 2rem;
+}
+
+.guide-section h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #2c3e50;
+}
+
+.guide-section h3 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin: 1rem 0;
+  color: #34495e;
+}
+
+.basic-info {
+  list-style: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.basic-info li {
+  margin: 0.5rem 0;
+}
+
+.model-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+
+.model-table th,
+.model-table td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.model-table th {
+  background: #f8f9fa;
+  font-weight: 600;
+}
+
+.app-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.app-card {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: box-shadow 0.3s ease;
+}
+
+.app-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.app-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  color: #2c3e50;
+}
+
+.app-card p,
+.app-card ul,
+.app-card ol {
+  color: #666;
+  line-height: 1.6;
+}
+
+.app-card ul,
+.app-card ol {
+  padding-left: 1.5rem;
+}
+
+.app-card li {
+  margin: 0.5rem 0;
+}
+
+.note-box {
+  margin-top: 2rem;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.steps-container {
+  margin: 2rem 0;
+}
+
+.step-item {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.step-item h3 {
+  color: #3b82f6;
+  margin-bottom: 1rem;
+}
+
+.step-list {
+  list-style: decimal;
+  margin-left: 1.5rem;
+  line-height: 1.6;
+}
+
+.step-list li {
+  margin-bottom: 0.5rem;
+}
+
+.note {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background: #fff3cd;
+  border-left: 4px solid #ffc107;
+  color: #856404;
+  border-radius: 4px;
+}
+
+/* Pricing Rules Styles */
+.pricing-info {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+
+.pricing-rules {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 1.5rem;
+}
+
+.pricing-rules li {
+  margin: 0.75rem 0;
+  padding: 0.5rem;
+  background: #e3f2fd;
+  border-radius: 4px;
+  border-left: 4px solid #2196f3;
+}
+
+.pricing-formula {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 6px;
+  margin: 1rem 0;
+  border: 2px solid #4caf50;
+  text-align: center;
+}
+
+.pricing-formula h4 {
+  margin: 0;
+  color: #2e7d32;
+  font-family: monospace;
+  font-size: 1.1rem;
+}
+
+.pricing-example {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 6px;
+  margin: 1rem 0;
+  border: 1px solid #ddd;
+}
+
+.pricing-example h4 {
+  margin-top: 0;
+  color: #555;
+}
+
+.pricing-example ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.pricing-example li {
+  margin: 0.5rem 0;
+  padding: 0.25rem 0;
+  font-family: monospace;
+}
+
+.model-id-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.model-id-container code {
+  font-family: monospace;
+  background: #f5f5f5;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}
+
+.copy-button {
+  padding: 4px 8px;
+  border: none;
+  background: #f0f0f0;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.copy-button:hover {
+  background: #e0e0e0;
+}
+
+.copy-button.copied {
+  background: #4caf50;
+  color: white;
+}
+
+.format-notice {
+  margin: 1rem 0;
+  padding: 1rem;
+  background: #fff5f5;
+  border-left: 4px solid #f56565;
+  border-radius: 4px;
+}
+
+.format-notice .highlight {
+  color: #f56565;
+  font-weight: bold;
+}
+
+.reference-link {
+  margin: 1rem 0;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 4px;
+}
+
+.reference-link a {
+  color: #3b82f6;
+  text-decoration: none;
+  margin-left: 0.5rem;
+}
+
+.reference-link a:hover {
+  text-decoration: underline;
+}
+
+.language-switcher {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.language-switcher button {
+  padding: 5px 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: white;
+  cursor: pointer;
+}
+
+.language-switcher button:hover {
+  background: #f0f0f0;
+}
+
+.guide-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 2rem;
+  gap: 2rem;
+}
+
+.back-button {
+  background: linear-gradient(45deg, #2563eb, #3b82f6);
+  color: white;
+  border: none;
+  padding: 0.6rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+}
+
+.back-button:hover {
+  background: #2980b9;
+  transform: translateX(-2px);
+}

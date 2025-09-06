@@ -1,0 +1,416 @@
+.settings-page {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.settings-page h1 {
+  color: #333;
+  text-align: center;
+}
+
+.settings-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.settings-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.settings-card h2 {
+  color: #2c3e50;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 0.5rem;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 640px) {
+  .info-item {
+    flex-direction: row;
+    align-items: center;
+  }
+  
+  .label {
+    min-width: 150px;
+  }
+}
+
+.label {
+  font-weight: 600;
+  margin-right: 1rem;
+  color: #666;
+}
+
+.value {
+  color: #2c3e50;
+}
+
+.highlight {
+  color: #2ecc71;
+  font-weight: bold;
+}
+
+.plan-badge {
+  background: linear-gradient(45deg, #2563eb, #3b82f6);
+  color: white;
+  padding: 0.25rem 1rem;
+  border-radius: 15px;
+  font-size: 0.9rem;
+}
+
+.code-block {
+  font-family: monospace;
+  background: #f5f5f5;
+  padding: 0.5rem;
+  border-radius: 4px;
+  word-break: break-all;
+  color: #2c3e50;
+}
+
+.api-key-section {
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.api-key-input {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 0.5rem;
+  width: 100%;
+}
+
+.api-key-input input {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.update-button {
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+  width: 100%;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.update-button:hover {
+  background: #219a52;
+}
+
+.update-button:disabled {
+  background: #95a5a6;
+  cursor: not-allowed;
+}
+
+.error {
+  color: #e74c3c;
+  text-align: center;
+  font-weight: bold;
+}
+
+.settings-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 2rem;
+  gap: 2rem;
+}
+
+.back-button {
+  background: linear-gradient(45deg, #2563eb, #3b82f6);
+  color: white;
+  border: none;
+  padding: 0.6rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+}
+
+.back-button:hover {
+  background: #2980b9;
+  transform: translateX(-2px);
+}
+
+.api-key-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .api-key-buttons {
+    flex-direction: row;
+    width: auto;
+  }
+
+  .api-key-input {
+    flex-direction: row;
+  }
+
+  .update-button,
+  .delete-button {
+    width: auto;
+  }
+}
+
+.delete-button {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+  width: 100%;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.delete-button:hover {
+  background: #c0392b;
+}
+
+.delete-button:disabled {
+  background: #95a5a6;
+  cursor: not-allowed;
+}
+
+.key-with-copy {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  position: relative;
+}
+
+.key-with-copy {
+  justify-content: center;
+}
+
+.copy-button {
+  position: static;  /* 改为 static 而不是 absolute */
+  padding: 4px 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 32px;
+  background: #f0f0f0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.copy-button:hover {
+  background: #e0e0e0;
+}
+
+.copy-button.copied {
+  color: #2ecc71;
+  background: #f0f0f0;
+}
+
+.alert-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  animation: slideInAndFade 10s ease forwards;
+}
+
+.alert {
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  padding: 16px 20px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: flex-start;
+  max-width: 320px;
+}
+
+.alert.success {
+  border-left: 4px solid #2ecc71;
+}
+
+.alert.error {
+  border-left: 4px solid #e74c3c;
+}
+
+.alert.success .alert-title {
+  color: #2ecc71;
+}
+
+.alert.error .alert-title {
+  color: #e74c3c;
+}
+
+.alert-content {
+  flex: 1;
+  margin-right: 10px;
+}
+
+.alert-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.alert-message {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.alert-close {
+  background: none;
+  border: none;
+  color: #999;
+  cursor: pointer;
+  padding: 4px;
+  font-size: 18px;
+}
+
+.alert-close:hover {
+  color: #666;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInAndFade {
+  0% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  5% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  90% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
+/* Taobao Payment Styles */
+.payment-options {
+  margin-top: 2rem;
+}
+
+.payment-divider {
+  text-align: center;
+  margin: 1.5rem 0;
+  position: relative;
+}
+
+.payment-divider::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #e1e8ed;
+}
+
+.payment-divider span {
+  background: #fff;
+  padding: 0 1rem;
+  color: #657786;
+  font-size: 0.9rem;
+  position: relative;
+  z-index: 1;
+}
+
+.taobao-payment {
+  background: linear-gradient(135deg, #ff6900 0%, #fcb900 100%);
+  border-radius: 12px;
+  padding: 1.5rem;
+  color: white;
+  text-align: center;
+}
+
+.taobao-payment h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.2rem;
+}
+
+.taobao-payment p {
+  margin: 0 0 1rem 0;
+  opacity: 0.9;
+  font-size: 0.9rem;
+}
+
+.taobao-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.taobao-link:hover {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.taobao-icon {
+  font-size: 1.2rem;
+}
+
+@media (max-width: 640px) {
+  .taobao-payment {
+    padding: 1rem;
+  }
+  
+  .taobao-link {
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+  }
+}

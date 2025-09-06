@@ -1,0 +1,99 @@
+{
+  "guide": {
+    "title": "API 使用指南",
+    "quickStart": {
+      "title": "快速开始",
+      "step1": {
+        "title": "1. 注册账号",
+        "desc": "点击\"Try ChatBot\" 按钮，然后选择 \"Sign up\" 进行注册",
+        "note": "注意：如果使用邮箱注册，需要进行邮箱验证"
+      },
+      "step2": {
+        "title": "2. 获取API密钥",
+        "list": {
+          "1": "登录后点击右上角的头像",
+          "2": "选择 \"Settings\" 选项",
+          "3": "在设置页面找到并复制 Model API Key"
+        }
+      },
+      "step3": {
+        "title": "3. 查看剩余额度",
+        "desc": "在聊天界面右上角可以查看剩余Token数量"
+      }
+    },
+    "basicInfo": {
+      "title": "基本信息",
+      "apiKeyDesc": "收到的sk开头的Key  或者从Settings页面获取的Model API Key",
+      "modelDesc": "请复制下方的模型 ID",
+      "baseUrlLabel": "基础URL/ API域名",
+      "apiKeyLabel": "API 密钥",
+      "modelLabel": "模型"
+    },
+    "models": {
+      "title": "可用模型",
+      "name": "模型名称",
+      "id": "模型 ID",
+      "rate": "费率"
+    },
+
+    "integration": {
+      "title": "应用接入",
+      "notice": "请使用 OpenAI 格式进行接入",
+      "documentation": "详细文档",
+      "tutorial": "查看图文教程",
+      "description": "选择OpenAI格式进行接入，支持以下多种方式：",
+      "tavern": {
+        "title": "酒馆",
+        "desc1": "来源选择 自定义(兼容OpenAI)",
+        "desc2": "填入Base URL，API Key和模型名即可使用"
+      },
+      "clineAgent": {
+        "title": "Cline Agent",
+        "desc1": "Provider选择OpenAI兼容 (Compatible)",
+        "desc2": "填入Base URL，API Key和模型名即可使用"
+      },
+      "n8n": {
+        "title": "N8N 工作流集成",
+        "step1": "添加HTTP Request节点",
+        "step2": "配置API认证信息",
+        "step3": "设置请求参数"
+      },
+      "chatbox": {
+        "title": "Chatbox 桌面客户端",
+        "feature1": "支持多种模型切换",
+        "feature2": "提供历史记录管理",
+        "feature3": "简洁的用户界面"
+      },
+      "cherryStudio": {
+        "title": "Cherry Studio",
+        "step1": "添加模型，输入模型ID",
+        "step2": "更改Base URL为: ${VITE_OPENAI_BASE_URL}",
+        "step3": "填入API Key"
+      },
+      "dify": {
+        "title": "Dify 接入",
+        "step1": "提供商设置中选择'OpenAI API'",
+        "step2": "设置Base URL为: ${VITE_OPENAI_BASE_URL}",
+        "step3": "使用 Gemini 模型名称"
+      }
+    },
+    "pricing": {
+      "title": "计价规则",
+      "description": "我们的新计价模型基于输入和输出token的分别计算：",
+      "inputRate": "输入token倍率：1倍（基准）",
+      "outputRate": "输出token倍率：对应模型的倍率",
+      "formula": "总消耗 = 输入token数 + (输出token数 × 模型倍率)",
+      "example": "示例：对于4倍费率的模型",
+      "exampleCalc": "• 输入：100 tokens × 1 = 100 消耗单位",
+      "exampleCalc2": "• 输出：50 tokens × 4 = 200 消耗单位", 
+      "exampleTotal": "• 总消耗：100 + 200 = 300 消耗单位",
+      "note": "这种计价方式确保了基于实际资源使用的公平定价，区分输入处理和输出生成的成本。"
+    },
+    "important": {
+      "title": "重要提示",
+      "tip1": "请妥善保管您的API Key，不要泄露给他人",
+      "tip2": "新用户会获得初始的免费额度",
+      "tip3": "可以在Settings页面购买更多Token"
+    }
+  }
+}
